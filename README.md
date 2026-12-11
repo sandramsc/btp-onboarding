@@ -39,7 +39,7 @@ To setup your BTP Enterprise Account follow this step-by-step guides:
  
 
 ### Known Issues
-"No known issues.
+"No known issues."
 
 ### How to obtain support
 [Create an issue](https://github.com/SAP-samples/btp-cloud-foundry-fiori-hello-world/issues) in this repository if you find a bug.
